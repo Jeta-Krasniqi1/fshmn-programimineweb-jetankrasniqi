@@ -1,0 +1,58 @@
+export const activities = [
+  {
+    id: 1,
+    title: "Riparo biçikletën",
+    category: "Praktikë",
+    price: 5,
+    places: 3,
+  },
+  {
+    id: 2,
+    title: "Qielli me teleskop",
+    category: "Shkencë",
+    price: 0,
+    places: 0,
+  },
+  {
+    id: 3,
+    title: "Poster me tipografi",
+    category: "Art",
+    price: 12,
+    places: 8,
+  },
+  {
+    id: 4,
+    title: "Eksperiment me ujë",
+    category: "Shkencë",
+    price: 7,
+    places: 4,
+  },
+  {
+    id: 5,
+    title: "Shëtitje fotografike",
+    category: "Art",
+    price: 0,
+    places: 10,
+  },
+  {
+    id: 6,
+    title: "Kopshti urban",
+    category: "Praktikë",
+    price: 6,
+    places: 5,
+  },
+  {
+    id: 7,
+    title: "Laboratori i tingullit",
+    category: "Art",
+    price: 9,
+    places: 2,
+  },
+  {
+    id: 8,
+    title: "Harta e yjeve",
+    category: "Shkencë",
+    price: 4,
+    places: 7,
+  },
+];
